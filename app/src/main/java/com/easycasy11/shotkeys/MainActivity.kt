@@ -24,6 +24,20 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
         t = textsOf(this)
         build()
+        if (intent?.getBooleanExtra(EXTRA_SCROLL_TEST, false) == true) {
+            try {
+                startActivity(
+                    CaptureActivity.intentForCapture(this, fromService = false)
+                        .putExtra(CaptureActivity.EXTRA_SCROLL, true)
+                )
+            } catch (e: Exception) {
+                Utils.toast(this, t.scrollFailed)
+            }
+        }
+    }
+
+    companion object {
+        const val EXTRA_SCROLL_TEST = "scrolltest"
     }
 
     override fun onResume() {
