@@ -1,0 +1,15 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{4e6c7f u0 com.easycasy11.shotkeys/.CaptureService}
+    intent={act=com.easycasy11.shotkeys.action.START cmp=com.easycasy11.shotkeys/.CaptureService}
+    packageName=com.easycasy11.shotkeys
+    processName=com.easycasy11.shotkeys
+    baseDir=/data/app/~~oq8FafotYE27ooVqyawe9A==/com.easycasy11.shotkeys-LT6emSYeRCxYYFUbb9q3Ng==/base.apk
+    dataDir=/data/user/0/com.easycasy11.shotkeys
+    app=ProcessRecord{311b539 2119:com.easycasy11.shotkeys/u0a130}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.easycasy11.shotkeys
+    isForeground=true foregroundId=77 foregroundNoti=Notification(channel=shotkeys_service shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x6a color=0x00000000 actions=2 vis=PRIVATE)
+    createTime=-2m15s546ms startingBgTimeout=--
+    lastActivity=-2m15s545ms restartTime=-2m15s545ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
