@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShotKeys</string>
+    <string name="accessibility_label">ShotKeys scrolling capture</string>
+    <string name="accessibility_desc">Used only for the experimental scrolling screenshot: it swipes the screen so ShotKeys can stitch one long image. Nothing is read or sent anywhere.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">لقطات</string>
+    <string name="accessibility_label">لقطات — اللقطة الطويلة</string>
+    <string name="accessibility_desc">بتستخدم في اللقطة الطويلة التجريبية بس: بتعمل تمرير للشاشة عشان التطبيق يجمع صورة طويلة. مفيش أي قراءة للشاشة ولا إرسال لأي حاجة.</string>
+</resources>
