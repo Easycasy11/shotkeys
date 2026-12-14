@@ -51,8 +51,8 @@ adb shell am start -n "$PKG/.MainActivity"
 sleep 5
 adb exec-out screencap -p > screenshots/01-home.png
 
-echo "== capture: app explanation card =="
-adb shell am start -n "$PKG/.CaptureActivity"
+echo "== capture: tap the big capture button =="
+tap_text "capture" || true
 sleep 3
 adb exec-out screencap -p > screenshots/02-consent-explainer.png
 
