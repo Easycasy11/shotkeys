@@ -10,12 +10,12 @@ def center(bounds):
     return ((x1 + x2) // 2, (y1 + y2) // 2)
 
 def main():
-    path, needle = sys.argv[1], sys.argv[2]
+    path, needle = sys.argv[1], sys.argv[2].lower()
     tree = ET.parse(path)
     for node in tree.iter("node"):
         text = (node.get("text") or "").strip()
         desc = (node.get("content-desc") or "").strip()
-        if needle in text or needle in desc:
+        if needle in text.lower() or needle in desc.lower():
             c = center(node.get("bounds") or "")
             if c:
                 print("%d %d" % c)

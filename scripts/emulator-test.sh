@@ -82,7 +82,10 @@ tap_text "كمّل" || tap_text "Continue" || {
 sleep 4
 focus
 adb exec-out screencap -p > screenshots/03-system-dialog.png
-tap_text "Start now" || tap_text "ابدأ الآن" || tap_text "Start" || true
+tap_text "START NOW" || tap_text "Start now" || tap_text "ابدأ الآن" || {
+  echo "   falling back to fixed coordinates for START NOW"
+  adb shell input tap $(( W * 74 / 100 )) $(( H * 64 / 100 ))
+}
 sleep 6
 
 echo "== editor =="
