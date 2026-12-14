@@ -1,15 +1,15 @@
 ACTIVITY MANAGER SERVICES (dumpsys activity services)
   User 0 active services:
-  * ServiceRecord{e65626e u0 com.easycasy11.shotkeys/.CaptureService}
+  * ServiceRecord{3557699 u0 com.easycasy11.shotkeys/.CaptureService}
     intent={act=com.easycasy11.shotkeys.action.START cmp=com.easycasy11.shotkeys/.CaptureService}
     packageName=com.easycasy11.shotkeys
     processName=com.easycasy11.shotkeys
-    baseDir=/data/app/~~1DIL3W-85EeB2u2t4YdQAQ==/com.easycasy11.shotkeys-eFupnAOr4Y4AR9E-pjzU1Q==/base.apk
+    baseDir=/data/app/~~hsHc5SGw-0gKjzA6l7112w==/com.easycasy11.shotkeys-Jbk-Q6b3HfkGIFnop-BibA==/base.apk
     dataDir=/data/user/0/com.easycasy11.shotkeys
-    app=ProcessRecord{5ca6a57 2168:com.easycasy11.shotkeys/u0a130}
+    app=ProcessRecord{fd7712b 2264:com.easycasy11.shotkeys/u0a130}
     allowWhileInUsePermissionInFgs=true
     recentCallingPackage=com.easycasy11.shotkeys
     isForeground=true foregroundId=77 foregroundNoti=Notification(channel=shotkeys_service shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x6a color=0x00000000 actions=2 vis=PRIVATE)
-    createTime=-38s895ms startingBgTimeout=--
-    lastActivity=-26s105ms restartTime=-38s895ms createdFromFg=true
+    createTime=-38s892ms startingBgTimeout=--
+    lastActivity=-26s140ms restartTime=-38s892ms createdFromFg=true
     startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=2
