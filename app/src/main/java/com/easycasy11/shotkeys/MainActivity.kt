@@ -254,6 +254,24 @@ class MainActivity : Activity() {
         val card = Ui.cardBox(this)
         card.addView(Ui.title(this, t.aboutTitle))
         card.addView(Ui.body(this, t.aboutDesc))
+        val tg = Ui.row(this)
+        val tgLp = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT)
+        tgLp.topMargin = Ui.dp(this, 16)
+        tg.layoutParams = tgLp
+        tg.background = Ui.round(this, if (Ui.isDark(this)) 0x1AFFFFFF else 0x11000000, 16, Ui.edge(this), 1)
+        val tgPad = Ui.dp(this, 14)
+        tg.setPadding(tgPad, tgPad, tgPad, tgPad)
+        tg.isClickable = true
+        tg.contentDescription = "telegram"
+        val tgCol = LinearLayout(this)
+        tgCol.orientation = LinearLayout.VERTICAL
+        tgCol.addView(Ui.textView(this, t.telegramRow, 14f, Ui.text(this), true))
+        tgCol.addView(Ui.textView(this, Links.TELEGRAM_LABEL, 12.5f, 0xFF7FB0FF.toInt()))
+        tg.addView(tgCol, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        tg.addView(Ui.textView(this, "\u2197", 18f, Ui.accent, true))
+        tg.setOnClickListener { openTelegram() }
+        card.addView(tg)
+
         val version = try {
             packageManager.getPackageInfo(packageName, 0).versionName ?: ""
         } catch (e: Exception) {
@@ -310,6 +328,14 @@ class MainActivity : Activity() {
             } catch (e2: Exception) {
                 Utils.toast(this, t.needOverlay)
             }
+        }
+    }
+
+    private fun openTelegram() {
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(Links.TELEGRAM_URL)))
+        } catch (e: Exception) {
+            Utils.toast(this, Links.TELEGRAM_URL)
         }
     }
 

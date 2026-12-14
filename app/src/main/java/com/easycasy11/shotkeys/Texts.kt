@@ -77,6 +77,8 @@ class Texts(lang: String) {
         "No internet, no ads, no tracking. Every screenshot stays on your phone, and you can delete it any time from the gallery."
     )
     val versionLabel get() = t("الإصدار", "Version")
+    val telegramRow get() = t("قناتنا على تيليجرام", "Our Telegram channel")
+    val telegramHint get() = t("تابعنا عشان أي تحديث جديد", "Follow for new updates")
 
     // ---------- scrolling capture (beta)
     val scrollTitle get() = t("لقطة طويلة (تجريبي)", "Scrolling capture (beta)")
